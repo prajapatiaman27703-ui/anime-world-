@@ -1,0 +1,143 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anime World</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+header{
+    background:linear-gradient(90deg,#6a11cb,#2575fc);
+    padding:20px;
+    text-align:center;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+nav{
+    margin-top:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h2{
+    font-size:2.5rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:1.1rem;
+}
+
+.anime-list{
+    padding:40px 20px;
+}
+
+.anime-list h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    background:#222;
+    width:250px;
+    padding:20px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#000;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Anime World</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Anime</a>
+        <a href="#">Characters</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Welcome Anime Fans!</h2>
+    <p>Explore your favorite anime series and characters.</p>
+</section>
+
+<section class="anime-list">
+    <h2>Popular Anime</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Naruto</h3>
+            <p>The story of Naruto Uzumaki becoming Hokage.</p>
+        </div>
+
+        <div class="card">
+            <h3>One Piece</h3>
+            <p>Luffy's adventure to find the legendary treasure.</p>
+        </div>
+
+        <div class="card">
+            <h3>Attack on Titan</h3>
+            <p>Humanity fights against giant Titans.</p>
+        </div>
+
+        <div class="card">
+            <h3>Demon Slayer</h3>
+            <p>Tanjiro's journey to save his sister.</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Anime World | Made by Aman Prajapati</p>
+</footer>
+
+</body>
+</html>
